@@ -5,7 +5,8 @@
 		"password": {"ENV": "dbpwd"},
 		"host": {"ENV": "dbhost"},
 		"database": {"ENV": "dbname"},
-		"port": {"ENV": "dbport"}
+		"port": {"ENV": "dbport"},
+		"ssl":{}
 	},
 	"test": {
 		"driver": "mysql",
@@ -13,7 +14,8 @@
 		"password":  {"ENV": "dbpwd"},
 		"host": {"ENV": "dbhost"},
 		"database": {"ENV": "dbname"},
-		"port": {"ENV": "dbport"}
+		"port": {"ENV": "dbport"},
+		"ssl": {}
 	}
 
 }
