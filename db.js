@@ -10,7 +10,6 @@ const pool = mysql.createPool({
 	password: dbPassword,
 	database: process.env.dbname,
 	port: process.env.dbport,
-	ssl:{},
 	allowPublicKeyRetrieval: true
 });
 
