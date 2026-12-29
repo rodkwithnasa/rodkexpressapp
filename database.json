@@ -6,7 +6,6 @@
 		"host": {"ENV": "dbhost"},
 		"database": {"ENV": "dbname"},
 		"port": {"ENV": "dbport"},
-		"ssl":{},
 		"allowPublicKeyRetrieval": true		
 	},
 	"test": {
@@ -16,7 +15,6 @@
 		"host": {"ENV": "dbhost"},
 		"database": {"ENV": "dbname"},
 		"port": {"ENV": "dbport"},
-		"ssl": {},
 		"allowPublicKeyRetrieval": true
 	}
 
