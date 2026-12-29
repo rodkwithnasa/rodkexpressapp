@@ -6,7 +6,8 @@
 		"host": {"ENV": "dbhost"},
 		"database": {"ENV": "dbname"},
 		"port": {"ENV": "dbport"},
-		"ssl":{}
+		"ssl":{},
+		"allowPublicKeyRetrieval": true		
 	},
 	"test": {
 		"driver": "mysql",
@@ -15,7 +16,8 @@
 		"host": {"ENV": "dbhost"},
 		"database": {"ENV": "dbname"},
 		"port": {"ENV": "dbport"},
-		"ssl": {}
+		"ssl": {},
+		"allowPublicKeyRetrieval": true
 	}
 
 }
