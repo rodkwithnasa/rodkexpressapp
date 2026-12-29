@@ -9,7 +9,8 @@ const pool = mysql.createPool({
 	user: process.env.dbuser,
 	password: dbPassword,
 	database: process.env.dbname,
-	port: process.env.dbport
+	port: process.env.dbport,
+	ssl:{}
 });
 
 // A wrapper to safely terminate connections
