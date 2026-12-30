@@ -1,0 +1,3 @@
+# Envfile
+strict true
+env "VERSION", type: "string", required: true, encrypted: false, redacted: false
